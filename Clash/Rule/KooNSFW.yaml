@@ -3,6 +3,11 @@ payload:
   # - DOMAIN-KEYWORD,bing
   # - DOMAIN,sydney.bing.com
   # - DOMAIN-SUFFIX,sydney.bing.com
+  
+  ## MiraPlay
+  - DOMAIN-SUFFIX,dbokutv.com
+  - DOMAIN,vid.dbokutv.com
+  
   # NSFW
   # - DOMAIN-SUFFIX,tiktokcdn.com
   - DOMAIN-KEYWORD,netflav
