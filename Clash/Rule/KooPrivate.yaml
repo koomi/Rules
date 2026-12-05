@@ -8,6 +8,9 @@ payload:
   ## cloudflare
   # - DOMAIN-SUFFIX,a.nel.cloudflare.com
   # - DOMAIN-SUFFIX,challenges.cloudflare.com
+  ## MiraPlay
+  - DOMAIN-SUFFIX,dbokutv.com
+  - DOMAIN,vid.dbokutv.com
   ## Cindy
   - DOMAIN-SUFFIX,cindy.app
   ## synology
