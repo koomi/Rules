@@ -13,6 +13,7 @@ payload:
   # - DOMAIN,vid.dbokutv.com
   ## Cindy
   - DOMAIN-SUFFIX,cindy.app
+  - DOMAIN-KEYWORD,cindy
   ## synology
   - DOMAIN-SUFFIX,checkip.synology.com
   - DOMAIN-SUFFIX,checkipv6.synology.com
